@@ -1,9 +1,15 @@
 ## Hi there! I'm Amber 👋
 
-## About Me
-- I'm a self-taught developer based in Malaysia
-- 
+### About Me
+- Self-taught developer based in Malaysia
+- Cadet at 42 Kuala Lumpur
+- Learning to be a full-stack developer
+- Cat-obsessed 😺
 
+### Languages and Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,git,figma" />
+</p>
 
 <!--
 **amberyeap/amberyeap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
