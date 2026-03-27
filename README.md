@@ -11,6 +11,20 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,git,figma" />
 </p>
 
+---
+### 42 Curriculum Projects
+| Project Name | Description | 
+|---|---|
+| [minishell](https://github.com/amberyeap/42kl-minishell) | A mini implementation of Unix shell | 
+| [cub3d](https://github.com/amberyeap/42kl-cub3d) | A simple 3D rendering engine, inspired by Wolfenstein3D |
+| [so_long](https://github.com/amberyeap/42kl-solong) | A simple top-down 2D game |
+| [ft_printf](https://github.com/amberyeap/42kl-printf) | A recreation of the standard C function, printf |
+| [CPP](https://github.com/amberyeap/42kl-cpp) | A collection of modules to introduce C++ with exercises that increases in difficulty |
+
+### Other Projects
+| Project Name | Description | Technologies |
+|---|---|---|
+| [Rock, Paper, Scissors](https://github.com/amberyeap/rock-paper-scissors) | A rock, paper, scissors game | HTML, CSS, Javascript |
 <!--
 **amberyeap/amberyeap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
